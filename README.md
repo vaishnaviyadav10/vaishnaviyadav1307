@@ -1,4 +1,4 @@
-# # 📈 Vaishnavi Yadav | Finance & Data Analytics Portfolio
+# 📈 Vaishnavi Yadav | Finance & Data Analytics Portfolio
 
 <p align="left">
   <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
@@ -18,26 +18,18 @@ A results-driven **International Finance (BBA)** student and **US CMA Candidate*
 
 ## 🛠️ Technical Ecosystem & Competencies
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Financial Engineering</h3>
-      <ul>
-        <li><b>Core Frameworks:</b> Financial Modelling, DCF Valuation, Cost Accounting (US CMA)</li>
-        <li><b>Strategic Planning:</b> P&L Forecasting, Working Capital Management, Sensitivity Analysis</li>
-        <li><b>Regulatory/Reporting:</b> MIS Frameworks, ESG Indicator Metrics</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💻 Data Science & Analytics</h3>
-      <ul>
-        <li><b>Programming:</b> Python (Pandas, NumPy, Scikit-Learn)</li>
-        <li><b>Data Layer:</b> Structured Query Language (SQL)</li>
-        <li><b>BI & Visualization:</b> Advanced Excel, Power BI, Tableau</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+| 📊 Financial Engineering | 💻 Data Science & Analytics |
+| :--- | :--- |
+| • **Core Frameworks:** Financial Modelling, DCF Valuation, Cost Accounting (US CMA) | • **Programming:** Python (Pandas, NumPy, Scikit-Learn) |
+| • **Strategic Planning:** P&L Forecasting, Working Capital Management, Sensitivity Analysis | • **Data Layer:** Structured Query Language (SQL) |
+| • **Regulatory/Reporting:** MIS Frameworks, ESG Indicator Metrics | • **BI & Visualization:** Advanced Excel, Power BI, Tableau |
+
+---
+
+## 📊 Git Activity & Metrics
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=vaishnaviyadav10&show_icons=true&theme=radical&hide_border=true" alt="Vaishnavi's GitHub Stats" height="150" />
+</p>
 
 ---
 
@@ -66,4 +58,5 @@ A results-driven **International Finance (BBA)** student and **US CMA Candidate*
 
 ---
 
-> "In God we trust; all others must bring data." — *W. Edwards Deming*
+
+
